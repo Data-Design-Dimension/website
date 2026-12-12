@@ -43,8 +43,14 @@ describe('profile drift', () => {
     expect(PROFILE.summary.length).toBeLessThanOrEqual(160);
   });
 
+  it('the home page title leads with the name and fits a search result', () => {
+    expect(PROFILE.pageTitle.startsWith(PROFILE.name)).toBe(true);
+    expect(PROFILE.pageTitle.length).toBeLessThanOrEqual(60);
+  });
+
   it('page metadata and structured data read from PROFILE', () => {
     const base = read('src/layouts/Base.astro');
+    expect(base).toMatch(/title = PROFILE\.pageTitle/);
     expect(base).toMatch(/description = PROFILE\.summary/);
     expect(base).toMatch(/PROFILE\.bio/);
     expect(base).toMatch(/PROFILE\.knowsAbout/);

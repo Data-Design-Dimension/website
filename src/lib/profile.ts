@@ -19,6 +19,8 @@ const jobTitle = 'Principal & AI Engineer';
 export const PROFILE = {
   name: 'Kathryn Hurchla',
   bio: 'Kathryn Hurchla builds digital experiences that redefine our lives, with deep expertise in AI, workflow development, creative production, and business strategy grounded in engineering principles. Her work ranges from agent harnesses and products to model post-training, observability, and evals. Data Design Dimension (DADEDA) is her independent creative technology practice.',
+  /** Home page <title>: name first for name searches, then the role. */
+  pageTitle: 'Kathryn Hurchla, AI Engineer & Creative Technologist',
   /** Page meta description: search results show about 155 characters. */
   summary:
     'Kathryn Hurchla builds digital experiences that redefine our lives. Deep expertise in AI, workflow development, creative, and strategy grounded in engineering.',
