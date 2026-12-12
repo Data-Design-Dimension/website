@@ -6,7 +6,7 @@ test.describe('Home page — Scrambler', () => {
   });
 
   test('page loads and has correct title', async ({ page }) => {
-    await expect(page).toHaveTitle(/DADEDA/);
+    await expect(page).toHaveTitle(/^Kathryn Hurchla/);
   });
 
   test('Scrambler region is present and accessible', async ({ page }) => {
