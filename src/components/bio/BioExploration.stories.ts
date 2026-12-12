@@ -26,7 +26,7 @@ const bioStatements = [
   'I make intelligent experiences where design and technology blur.',
   'First principles thinking, accelerated by AI-first engineering.',
   'Compel action with data science backed storytelling.',
-  'Associate Principal Engineer. Creative technologist. Data designer.',
+  'AI engineer. Creative technologist. Data designer.',
 ];
 
 // ── Modular Reorder ──────────────────────────────────────

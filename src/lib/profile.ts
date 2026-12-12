@@ -1,0 +1,37 @@
+/**
+ * Who Kathryn is and what she does: the one source for page metadata,
+ * structured data, WebMCP payloads and llms.txt (checked by
+ * tests/profile-drift.test.ts, since llms.txt is a static file).
+ *
+ * Positioning leads with value, matching the LinkedIn profile. Dated job
+ * history (past titles, start and end months) belongs in the resume PDF
+ * only, so it never has to be updated in more than one place.
+ */
+const organization = {
+  name: 'Data Design Dimension',
+  alternateName: 'DADEDA',
+  legalName: 'Data, Design & Daughters LLC',
+  url: 'https://dadeda.design',
+} as const;
+
+const jobTitle = 'AI Engineer & Data Designer';
+
+export const PROFILE = {
+  name: 'Kathryn Hurchla',
+  bio: 'Kathryn Hurchla builds digital experiences that redefine our lives, with deep expertise in AI, workflow development, creative production, and business strategy grounded in engineering principles. Her work ranges from agent harnesses and products to model post-training, observability, and evals. Data Design Dimension (DADEDA) is her independent creative technology practice.',
+  jobTitle,
+  organization,
+  oneLiner: `${jobTitle}, ${organization.name} (${organization.alternateName}).`,
+  contactEmail: 'kathryn@dadeda.design',
+  siteUrl: 'https://dadeda.design',
+  linkedInUrl: 'https://www.linkedin.com/in/kathrynhurchla/',
+  gitHubUrl: 'https://github.com/khurchla',
+  resumeUrl: '/Kathryn_Hurchla_resume.pdf',
+} as const;
+
+/** Titles from past roles. The drift test fails if any appears on the site. */
+export const RETIRED_TITLES = [
+  'Associate Principal Engineer',
+  'Technology Lead',
+  'Data Science Lead',
+] as const;

@@ -1,4 +1,6 @@
 ---
+import { PROFILE } from '../lib/profile';
+
 interface Props {
   title?: string;
   description?: string;
@@ -7,7 +9,7 @@ interface Props {
 
 const {
   title = 'DADEDA : Kathryn Hurchla',
-  description = 'Kathryn Hurchla is an Associate Principal Engineer at Fantasy specializing in AI-first creative engineering and data visualization. Data Design Dimension (DADEDA) is her independent practice.',
+  description = PROFILE.bio,
   ogImage = '/apple-touch-icon.png',
 } = Astro.props;
 
@@ -68,8 +70,8 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://dadeda.d
           "@type": "Person",
           "@id": "https://dadeda.design/#kathryn",
           "name": "Kathryn Hurchla",
-          "jobTitle": "Associate Principal Engineer",
-          "worksFor": { "@type": "Organization", "name": "Fantasy", "url": "https://fantasy.co" },
+          "jobTitle": PROFILE.jobTitle,
+          "worksFor": { "@id": "https://dadeda.design/#dadeda" },
           "alumniOf": [
             { "@type": "CollegeOrUniversity", "name": "Maryland Institute College of Art", "url": "https://mica.edu" },
             { "@type": "CollegeOrUniversity", "name": "NYSCC at Alfred University" }
@@ -81,7 +83,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://dadeda.d
             "https://github.com/khurchla",
             "https://github.com/Data-Design-Dimension"
           ],
-          "description": description
+          "description": PROFILE.bio
         },
         {
           "@type": "WebSite",
@@ -95,10 +97,10 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://dadeda.d
         {
           "@type": "Organization",
           "@id": "https://dadeda.design/#dadeda",
-          "name": "Data Design Dimension",
-          "alternateName": "DADEDA",
-          "legalName": "Data, Design & Daughters LLC",
-          "url": "https://dadeda.design",
+          "name": PROFILE.organization.name,
+          "alternateName": PROFILE.organization.alternateName,
+          "legalName": PROFILE.organization.legalName,
+          "url": PROFILE.organization.url,
           "founder": { "@id": "https://dadeda.design/#kathryn" }
         }
       ]
