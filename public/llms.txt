@@ -28,11 +28,11 @@ She makes intelligent experiences where design and technology blur, using first 
 
 ## Recognition
 
+- Inaugural AI Engineer Code Summit attendee (2025)
+- Towards Data Science author
+- Certified Scrum Product Owner (Scrum Alliance, 2020)
 - Plotly Dash Ambassador (2021-2025)
 - Nightingale (Data Visualization Society) contributing author and editor
-- Towards Data Science author
-- Inaugural AI Engineer Code Summit attendee (2025)
-- Certified Scrum Product Owner (Scrum Alliance, 2020)
 
 ## Project: Data Design Dimension
 
