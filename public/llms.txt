@@ -32,7 +32,6 @@ She makes intelligent experiences where design and technology blur, using first 
 - Inaugural AI Engineer Code Summit attendee (2025)
 - Speaker, Maintainers Summit at PyCon US (Python Software Foundation, 2022): open source contribution models, co-presented with the Dash Community Manager
 - Towards Data Science author
-- Certified Scrum Product Owner (Scrum Alliance, 2020)
 - Plotly Dash Ambassador (2021-2025)
 - Speaker, Outlier Unconference (Data Visualization Society, 2022): workshop on building custom graph style themes
 - Nightingale (Data Visualization Society) contributing author and editor
