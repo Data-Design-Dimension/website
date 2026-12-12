@@ -17,13 +17,12 @@ She makes intelligent experiences where design and technology blur, using first 
 ## Areas of Expertise
 
 - AI engineering and creative technology
+- Context engineering, generative UI, evals and observability
 - Agent frameworks, MCP, WebMCP, plugins, skills
 - RAG, vector indexes, LoRA/QLoRA fine-tuning
 - TypeScript, Node.js, Lit, React, Next.js, A2UI/AG-UI, Vue/Nuxt
 - Python (expert), asyncio
 - WebGL, real-time networking (WebRTC, WebSocket)
-- Data visualization (D3, Plotly Dash)
-- Color science (OKLCH, perceptually uniform palettes)
 
 ## Recognition
 

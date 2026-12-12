@@ -19,8 +19,27 @@ const jobTitle = 'Principal & AI Engineer';
 export const PROFILE = {
   name: 'Kathryn Hurchla',
   bio: 'Kathryn Hurchla builds digital experiences that redefine our lives, with deep expertise in AI, workflow development, creative production, and business strategy grounded in engineering principles. Her work ranges from agent harnesses and products to model post-training, observability, and evals. Data Design Dimension (DADEDA) is her independent creative technology practice.',
+  /** Page meta description: search results show about 155 characters. */
+  summary:
+    'Kathryn Hurchla builds digital experiences that redefine our lives. Deep expertise in AI, workflow development, creative, and strategy grounded in engineering.',
   jobTitle,
   organization,
+  /** JSON-LD knowsAbout: what to be found for. Past focus areas stay in the cards. */
+  knowsAbout: [
+    'AI engineering',
+    'AI agents',
+    'agent frameworks',
+    'context engineering',
+    'generative UI',
+    'model post-training',
+    'LLM observability',
+    'evals',
+    'WebMCP',
+    'creative technology',
+    'Python',
+    'TypeScript',
+    'WebGL',
+  ],
   oneLiner: `${jobTitle}, ${organization.name} (${organization.alternateName}).`,
   contactEmail: 'kathryn@dadeda.design',
   siteUrl: 'https://dadeda.design',

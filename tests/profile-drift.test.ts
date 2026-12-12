@@ -39,9 +39,15 @@ describe('profile drift', () => {
     );
   });
 
+  it('the page description fits a search result', () => {
+    expect(PROFILE.summary.length).toBeLessThanOrEqual(160);
+  });
+
   it('page metadata and structured data read from PROFILE', () => {
     const base = read('src/layouts/Base.astro');
+    expect(base).toMatch(/description = PROFILE\.summary/);
     expect(base).toMatch(/PROFILE\.bio/);
+    expect(base).toMatch(/PROFILE\.knowsAbout/);
     expect(base).toMatch(/PROFILE\.jobTitle/);
   });
 

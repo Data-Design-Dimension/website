@@ -9,7 +9,7 @@ interface Props {
 
 const {
   title = 'DADEDA : Kathryn Hurchla',
-  description = PROFILE.bio,
+  description = PROFILE.summary,
   ogImage = '/apple-touch-icon.png',
 } = Astro.props;
 
@@ -76,7 +76,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://dadeda.d
             { "@type": "CollegeOrUniversity", "name": "Maryland Institute College of Art", "url": "https://mica.edu" },
             { "@type": "CollegeOrUniversity", "name": "NYSCC at Alfred University" }
           ],
-          "knowsAbout": ["AI engineering", "data visualization", "creative technology", "WebMCP", "agent frameworks", "Python", "TypeScript", "WebGL", "design systems"],
+          "knowsAbout": PROFILE.knowsAbout,
           "url": "https://dadeda.design",
           "sameAs": [
             "https://www.linkedin.com/in/kathrynhurchla/",
