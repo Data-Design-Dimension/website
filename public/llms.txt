@@ -23,6 +23,8 @@ She makes intelligent experiences where design and technology blur, using first 
 - TypeScript, Node.js, Lit, React, Next.js, A2UI/AG-UI, Vue/Nuxt
 - Python (expert), asyncio
 - WebGL, real-time networking (WebRTC, WebSocket)
+- Data visualization (D3, Plotly Dash)
+- Color science (OKLCH, perceptually uniform palettes)
 
 ## Recognition
 

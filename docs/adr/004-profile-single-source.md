@@ -20,7 +20,7 @@ They also led with a past employer's job title. Search engines and AI answer eng
 ## Consequences
 - A title or bio change is one edit in `profile.ts` plus the `llms.txt` quote, and the test says if the second was missed.
 - When a role ends, add its title to `RETIRED_TITLES`.
-- Positioning lists only current focus (AI engineering, agents, evals). Earlier data visualization and design work is shown by its cards, not claimed in the bio, `knowsAbout` or `llms.txt` expertise.
+- Positioning leads with current focus (AI engineering, agents, evals). Data visualization and design stay out of the bio and summary and sit last in `knowsAbout` and the `llms.txt` expertise list; their cards show that work.
 - Project cards may still name the employer where the work was made (for example "demoed by Fantasy"); that is provenance, not job history.
 
 ## Follow-up (queued)

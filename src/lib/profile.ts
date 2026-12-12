@@ -24,7 +24,11 @@ export const PROFILE = {
     'Kathryn Hurchla builds digital experiences that redefine our lives. Deep expertise in AI, workflow development, creative, and strategy grounded in engineering.',
   jobTitle,
   organization,
-  /** JSON-LD knowsAbout: what to be found for. Past focus areas stay in the cards. */
+  /**
+   * JSON-LD knowsAbout: what to be found for, current focus first. No limit
+   * on length; earlier entries tend to carry more weight with search and AI
+   * tools, so past focus areas sit at the end.
+   */
   knowsAbout: [
     'AI engineering',
     'AI agents',
@@ -39,6 +43,8 @@ export const PROFILE = {
     'Python',
     'TypeScript',
     'WebGL',
+    'data visualization',
+    'design systems',
   ],
   oneLiner: `${jobTitle}, ${organization.name} (${organization.alternateName}).`,
   contactEmail: 'kathryn@dadeda.design',
