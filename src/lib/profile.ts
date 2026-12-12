@@ -14,7 +14,7 @@ const organization = {
   url: 'https://dadeda.design',
 } as const;
 
-const jobTitle = 'AI Engineer & Data Designer';
+const jobTitle = 'Principal & AI Engineer';
 
 export const PROFILE = {
   name: 'Kathryn Hurchla',
