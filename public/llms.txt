@@ -2,7 +2,7 @@
 
 > Kathryn Hurchla builds digital experiences that redefine our lives, with deep expertise in AI, workflow development, creative production, and business strategy grounded in engineering principles. Her work ranges from agent harnesses and products to model post-training, observability, and evals. Data Design Dimension (DADEDA) is her independent creative technology practice.
 
-She makes intelligent experiences where design and technology blur, using first principles thinking and core tenets, accelerated by AI-first engineering approaches.
+She makes intelligent systems and experiences where design and technology blur, using first principles thinking and core tenets, accelerated by AI-first engineering approaches.
 
 ## Quick Facts
 
