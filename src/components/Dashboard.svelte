@@ -64,7 +64,7 @@
         if (navigator.share) {
           navigator.share({
             title: 'DADEDA — Kathryn Hurchla',
-            text: 'I make intelligent experiences where design and technology blur.',
+            text: 'I make intelligent systems and experiences where design and technology blur.',
             url: 'https://dadeda.design',
           }).catch(() => {});
         } else if (navigator.clipboard) {

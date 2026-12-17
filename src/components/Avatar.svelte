@@ -153,7 +153,7 @@
   <span class="avatar-bio" aria-hidden={!hovered}>
     <span class="bio-name">Kathryn Hurchla</span>
     <span class="bio-blurb">
-      I make intelligent experiences where technology and design blur. Find me building AI-enabled moments of wonder through cross-disciplinary design &amp; engineering with people and brands that disrupt and lead industries.
+      I make intelligent systems and experiences where technology and design blur. Find me building AI-enabled moments of wonder through cross-disciplinary design &amp; engineering with people and brands that disrupt and lead industries.
     </span>
     <span class="bio-blurb">
       Data Design Dimension—DADEDA—is an indy creative tech studio and an ethos. A personal commitment to work that suits the technologist and creative in me, and a structure for projects and sharing thoughts, written and talks.

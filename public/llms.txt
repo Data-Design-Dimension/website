@@ -1,13 +1,13 @@
 # DADEDA — Kathryn Hurchla
 
-> Kathryn Hurchla is an Associate Principal Engineer at Fantasy specializing in AI-first creative engineering and data visualization. Data Design Dimension (DADEDA) is her independent practice.
+> Kathryn Hurchla builds digital experiences that redefine our lives, with deep expertise in AI, workflow development, creative production, and business strategy grounded in engineering principles. Her work ranges from agent harnesses and products to model post-training, observability, and evals. Data Design Dimension (DADEDA) is her independent creative technology practice.
 
-She makes intelligent experiences where design and technology blur, using first principles thinking and core tenets, accelerated by AI-first engineering approaches.
+She makes intelligent systems and experiences where design and technology blur, using first principles thinking and core tenets, accelerated by AI-first engineering approaches.
 
 ## Quick Facts
 
-- Role: Associate Principal Engineer at Fantasy (since Jan 2026)
-- Previously: Technology Lead, Data Science Lead at Fantasy (May 2022 – Jan 2026)
+- Role: Principal & AI Engineer, Data Design Dimension (DADEDA)
+- Previously: Fantasy, a global design agency (2022–2026). Full experience: /Kathryn_Hurchla_resume.pdf
 - Education: MPS Data Analytics & Visualization (MICA), BFA Visual Art (NYSCC at Alfred)
 - Located: Northeast Kingdom, Vermont
 - LinkedIn: https://www.linkedin.com/in/kathrynhurchla/
@@ -17,6 +17,7 @@ She makes intelligent experiences where design and technology blur, using first 
 ## Areas of Expertise
 
 - AI engineering and creative technology
+- Context engineering, generative UI, evals and observability
 - Agent frameworks, MCP, WebMCP, plugins, skills
 - RAG, vector indexes, LoRA/QLoRA fine-tuning
 - TypeScript, Node.js, Lit, React, Next.js, A2UI/AG-UI, Vue/Nuxt
@@ -27,11 +28,13 @@ She makes intelligent experiences where design and technology blur, using first 
 
 ## Recognition
 
-- Plotly Dash Ambassador (2021-2025)
-- Nightingale (Data Visualization Society) contributing author and editor
-- Towards Data Science author
+- Speaker, Women Who Code Leadership Summit (2026): "Beyond the Chat: WebMCP, Generative Interfaces, & Your Site," hands-on workshop
 - Inaugural AI Engineer Code Summit attendee (2025)
-- Certified Scrum Product Owner (Scrum Alliance, 2020)
+- Speaker, Maintainers Summit at PyCon US (Python Software Foundation, 2022): open source contribution models, co-presented with the Dash Community Manager
+- Towards Data Science author
+- Plotly Dash Ambassador (2021-2025)
+- Speaker, Outlier Unconference (Data Visualization Society, 2022): workshop on building custom graph style themes
+- Nightingale (Data Visualization Society) contributing author and editor
 
 ## Project: Data Design Dimension
 

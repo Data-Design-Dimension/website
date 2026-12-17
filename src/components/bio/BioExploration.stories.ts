@@ -6,7 +6,7 @@ import TypingBio from './TypingBio.svelte';
 
 // Bio content — Kathryn's voice
 const bioPhrases = [
-  'I make intelligent experiences',
+  'I make intelligent systems and experiences',
   'where design and technology blur,',
   'using first principles thinking',
   'and core tenets,',
@@ -15,7 +15,7 @@ const bioPhrases = [
 ];
 
 const bioRotateWords = [
-  'intelligent experiences',
+  'intelligent systems and experiences',
   'compelling data stories',
   'creative technology',
   'visual systems',
@@ -23,10 +23,10 @@ const bioRotateWords = [
 ];
 
 const bioStatements = [
-  'I make intelligent experiences where design and technology blur.',
+  'I make intelligent systems and experiences where design and technology blur.',
   'First principles thinking, accelerated by AI-first engineering.',
   'Compel action with data science backed storytelling.',
-  'Associate Principal Engineer. Creative technologist. Data designer.',
+  'AI engineer. Creative technologist. Data designer.',
 ];
 
 // ── Modular Reorder ──────────────────────────────────────
@@ -68,7 +68,7 @@ export const HyperScramble: StoryObj<typeof HyperBio> = {
     props: args,
   }),
   args: {
-    text: 'I make intelligent experiences where design and technology blur.',
+    text: 'I make intelligent systems and experiences where design and technology blur.',
     duration: 1200,
     animateOnHover: true,
   },
