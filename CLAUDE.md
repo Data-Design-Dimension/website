@@ -68,7 +68,8 @@ Always test-first:
 - `prefers-color-scheme`: respect dark/light preference
 
 ## Git
-- Branch naming: feature/, fix/, content/
+- Branch from `develop` as `<type>/<issue>-<short-name>`. Open PRs with `--base develop`
+- Only Kathryn approves merges to `main`
 - Conventional commits (feat:, fix:, docs:, style:, refactor:)
 - Run `pnpm build` before committing
 - Never commit .env files or API keys
